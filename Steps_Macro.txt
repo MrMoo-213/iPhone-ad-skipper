@@ -1,0 +1,9 @@
+1. Click "SWIPE TO MOVE"
+2. Wait for __ Seconds
+3. Wait for advert to skip (button,app_store_button,button,button)
+4. Click "Get More" (x4 step 3)
+5. Click "Claim all"
+6. Repeat 1-5
+
+cd C:\Users\jakep\Downloads
+python ad_skipper.py
